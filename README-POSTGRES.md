@@ -12,13 +12,7 @@ From the project root, run:
 docker-compose up -d
 ```
 
-This will start a PostgreSQL container with the default credentials:
-
-- **Host:** localhost
-- **Port:** 5432
-- **User:** root
-- **Password:** root
-- **Database:** InventoryDB
+This will start a PostgreSQL container with the default credentials (see Docker file):
 
 ---
 
@@ -71,13 +65,7 @@ Enter password: `root`
 
 ## 4. Using a GUI (Optional)
 
-You can use tools like **pgAdmin** or **DBeaver** to connect:
-
-- Host: `localhost`
-- Port: `5432`
-- User: `root`
-- Password: `root`
-- Database: `InventoryDB`
+You can use tools like **pgAdmin** or **DBeaver** to connect
 
 ---
 
@@ -88,13 +76,3 @@ To stop the PostgreSQL container:
 ```sh
 docker-compose down
 ```
-
----
-
-## 6. Troubleshooting
-
-- Make sure Docker is running.
-- Ensure port 5432 is not used by another service.
-- If you change credentials in `docker-compose.yml`, update your NestJS config accordingly.
-
----
